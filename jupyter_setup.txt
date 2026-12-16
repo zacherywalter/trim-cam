@@ -1,0 +1,15 @@
+Set up python environment
+
+Set up environment
+
+$ python -m venv venv
+$ source venv/bin/activate
+$ pip install -r requirements.txt
+$ pip install jupyterlab
+
+
+
+Run Jupyter Lab
+
+$ source venv/bin/activate
+$ jupyter-lab
